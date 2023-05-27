@@ -1,0 +1,17 @@
+# Reading 11
+### chatGPT insertions indicated by 🤖
+---
+## Statement of relevance:
+- This article discusses the differences between windows 10 and windows server, specifically in reference to windows server 2016. Windows server is a powerful OS that can run on significantly more powerful hardware, and is designed to serve a group management function. Windows server is an extremely common choice in the industry for its power and versatility, and it is vital that we familiarize ourselves with its functions.
+## What is a server, and how is it different from a regular computer? How would you describe this difference to a friend who doesn’t know much about computers?
+- A server is like a souped up computer that is designed to deliver fast and efficient services to other computers it is connected to. Nearly everything you use on the internet uses some kind of server to make backend processes work. When playing a video game online with friends, you connect to the same server together. When you access a website, that website is hosted on a remote, yet publicly accessible server. When you receive or send an email, that email goes through a mail server to reach its intended destination. A server dedicates its resources entirely to its role, whatever that may be, while your standard desktop computer distributes the workload a little differently in order to provide more versatility for day to day work. 
+## How does the way Windows Server receives updates differ from Windows Home and Pro?
+- Windows home and pro both receive update packages much more frequently, as these OS's are used by a much wider audience than Windows Server. Windows server can also disable updates entirely, in order to ensure consistent functionality over the long term.
+## Does Windows Server have different hardware requirements than Windows Home or Pro?
+- Windows Server doesn't necessarily have different hardware requirements per se, it can theoretically run on minute hardware compared to what you find in even most small notebooks today: 1.4 ghz 64 bit processor is a requirement, and it must have at least 512 mb of RAM and 32gb system memory. This would be a device with lower hardware specs than most budget smartphones, and yet would be fully qualified to run windows server without issues. However, Windows Server can use much more powerful hardware at the high end than windows home or pro can, tipping the scales at a max of 24TB of RAM supported, with support for an unlimited number of cores. When compared to Windows Pro's max of 2TB RAM and 2 physical cpus (64 bit version supporting a maximum of 256 cores), a sense of scale can be achieved to understand the magnitude of hardware being used to run servers.
+---
+## Things I want to know more about:
+- What are GPU servers, and why are they so important for training LLMs? What "unusual" techniques are GPU servers commonly used for in cybersecurity?
+- While the max specs for windows server are quite impressive, they seem a bit excessive for most use cases. What are the most commonly used hardware specs to run windows server for typical roles in medium to large sized businesses?
+- How does the lack of updates affect security? Is the impact positive, keeping the system locked down from intrusion due to a consistent platform, or is there a degree of vulnerability by losing out on patches and new bug fixes?
+- Why does Windows Server take significantly longer than Windows Home or Pro to receive updates, while the opposite is true when referring to new editions?
