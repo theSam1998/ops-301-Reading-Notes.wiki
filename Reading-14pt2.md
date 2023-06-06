@@ -1,5 +1,5 @@
 # Reading 14 - Part II
-### chatgpt insertions indicated by: :robot_face:
+### chatgpt insertions indicated by: 🤖
 ---
 ## Statement Of Relevance:
 - Group Policies are one of the most common and efficient ways for businesses using Windows OS on their networks to manage large groups of computers at once. Group Policy provides a centralized place to perform that management within Active Directory. Being used extensively in large corporate administrative environments, and even smaller businesses (I believe the POS computers at work have some sort of group policy implemented.), it is vital that we become familiar with Group Policy and how to use it properly in our future as cybersecurity professionals.
